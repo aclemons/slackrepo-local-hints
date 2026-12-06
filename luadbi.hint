@@ -1,2 +1,2 @@
-ADDREQUIRES="postgresql"
+ADDREQUIRES="postgresql19"
 OPTIONS="DBs="free""
