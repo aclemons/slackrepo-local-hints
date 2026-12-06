@@ -1,0 +1,2 @@
+DELREQUIRES=postgresql18
+ADDREQUIRES=postgresql19
